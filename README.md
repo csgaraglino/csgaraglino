@@ -75,18 +75,22 @@ A major reason for building Tinker is resilience. Cloud AI services are powerful
 
 <a id="switchit"></a>
 
-### SwitchIt
+### SwitchIt SRBO
 
 <div align="center">
   <img src="assets/switchit-hero-branded.png" alt="SwitchIt model railroad switching puzzles" width="600"><br>
   <img src="assets/switchit-logo.png" alt="SwitchIt logo" width="115">
 </div>
 
-SwitchIt is a software application for model railroaders who want **realistic operations on small layouts**. It keeps an inventory of locomotives and rolling stock, helps operators describe their tracks, and creates switching assignments for compact railroads. A hobbyist can run a meaningful operating session on a shelf layout or tabletop setup without needing a large railroad, complicated paperwork, or a full train-control system.
+SwitchIt SRBO (**Small Railroad Big Operations**) is a model railroad operations application designed to make realistic switching accessible to everyday hobbyists. Inspired by traditional Inglenook shunting puzzles, it helps people discover how much they can learn and enjoy with a locomotive, a handful of cars, and a few pieces of track. Whether on a shelf layout, a portable module, a tabletop, or even the living room floor, operators can experience meaningful railroad operations without a large layout or complicated paperwork.
 
-SwitchIt is inspired by traditional Inglenook switching but treats the activity as railroad operations rather than an arcade game. The software prepares an assignment; the person operates the trains and makes the decisions. Its design also demonstrates broader ILGM engineering skills: desktop application packaging, local data storage, responsive interfaces, workflow modeling, and software licensing. Development is ongoing, and not every planned workspace is complete.
+SwitchIt manages locomotive and rolling stock inventories, track configurations, switching assignments, and operating sessions. A mobile companion brings switching assignments and car position tracking to the layout. **SwitchIt is not a game or a train-control system:** the software prepares and manages the operating session; the person physically operates the trains and makes the switching decisions.
 
-<small>**Technology:** Node.js, SQLite, JavaScript, HTML, CSS, and a native macOS AppKit/WebKit wrapper. Local-first architecture with optional access from other devices on the same network; Windows support is planned.</small>
+SwitchIt is a personal passion project intended to be available as a free, noncommercial application for the model railroad community. Development is ongoing, with early access planned for January 2027.
+
+**Learn more, watch demonstrations, and register your interest at [SwitchIt SRBO](https://www.switchitsrbo.com/).**
+
+<small>**Technology:** Node.js, SQLite, JavaScript, HTML, CSS, and a native macOS AppKit/WebKit wrapper. Local-first architecture with a mobile companion over the local network; Windows support is planned.</small>
 
 <br>
 
