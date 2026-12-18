@@ -63,9 +63,9 @@ NICO supports content creation and editing, Divi 4 layouts and modules, media, v
 
 Tinker AI Studio is a locally hosted artificial intelligence workshop for software development, research, writing, experimentation and practical problem solving. It brings together Tinker Studio, the application where work happens; Tinker OS, the operating principles and instructions guiding AI interactions; and Tinker Config, the workspace configuration and document templates.
 
-Current development includes local model evaluation, configurable reasoning, image-aware conversations, conversation export, code validation using real development tools, and MCP connections such as NICO. Tinker Base and Tinker Wiki are independently developed knowledge components intended to complement the Studio. The goal is to give people greater control over their AI tools and information while keeping human judgment at the center of the work.
+Current development includes local model evaluation, configurable reasoning, image-aware conversations, conversation export, code validation using real development tools, and MCP connections such as NICO. Tinker Base and Tinker Wiki are independently developed knowledge components intended to complement the Studio. A native iPad companion application connects to the locally hosted Studio, extending the workshop to a tablet. The goal is to give people greater control over their AI tools and information while keeping human judgment at the center of the work.
 
-<small>**Technology:** Apple silicon, local language models, GGUF, llama.cpp, local HTTP APIs, MCP and custom application interfaces.</small>
+<small>**Technology:** Apple silicon, local language models, GGUF, llama.cpp, local HTTP APIs, MCP, Swift, native iPadOS development and WebKit-based application interfaces.</small>
 
 <br>
 
@@ -84,13 +84,13 @@ Current development includes local model evaluation, configurable reasoning, ima
 
 SwitchIt SRBO (**Small Railroad Big Operations**) brings realistic switching operations to compact model railroads, including shelf layouts, T-Trak modules and tabletop switching districts. Inspired by traditional Inglenook switching, it supports both traditional and compact operating templates and generates solvable assignments for the operator's own equipment and track plans.
 
-SwitchIt brings together locomotive and rolling stock inventory, reusable track plans, session design and dispatcher workflows. A phone companion supports assignments and car position verification over the local network. The software creates the assignment; the operator physically runs the trains and makes the switching decisions. No cloud service or AI is required.
+SwitchIt brings together locomotive and rolling stock inventory, reusable track plans, session design and dispatcher workflows. A phone companion supports assignments and car position verification over the local network, including a native iPhone companion application. The software creates the assignment; the operator physically runs the trains and makes the switching decisions. No cloud service or AI is required.
 
 SwitchIt is a personal passion project intended to be available as a free, noncommercial application for the model railroad community. Early access is planned for January 2027.
 
 **Learn more, watch demonstrations, and register your interest at [SwitchIt SRBO](https://www.switchitsrbo.com/).**
 
-<small>**Technology:** Node.js, SQLite, JavaScript, HTML, CSS, native macOS AppKit/WebKit and local-network companion interfaces.</small>
+<small>**Technology:** Node.js, SQLite, JavaScript, HTML, CSS, native macOS AppKit/WebKit, native iPhone application development and local-network companion interfaces.</small>
 
 <br>
 
