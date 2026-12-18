@@ -19,11 +19,11 @@ This is a public overview of the projects and development work behind ILGM. The 
   <img src="assets/ilgm-inc-logo.png" alt="ILGM Plugins logo" width="115">
 </div>
 
-ILGM Plugins is the software foundation behind many of the websites ILGM builds and hosts. Its portfolio of **more than 70 WordPress and WooCommerce applications** includes original tools and carefully maintained third-party components. These applications handle practical business needs such as publishing announcements, managing commerce, affiliate programs, tracking links, measuring results, and communicating with customers.
+ILGM Plugins is the software foundation behind many of the websites ILGM builds and hosts. Its portfolio of more than 70 WordPress and WooCommerce applications combines original software with carefully maintained third-party components. These tools support publishing, commerce, affiliate programs, analytics, customer communication and website administration across ILGM-managed environments.
 
-For example, ILGM Bulletins lets a client publish a scheduled announcement without rebuilding a page, while other plugins extend the behavior of an online store or provide information that standard WordPress installations do not expose. Some tools are small, focused improvements; others connect several business processes. The common goal is to give clients useful control over their websites without forcing them to become software administrators. Plugins are tested and maintained for ILGM-managed environments, and client systems remain private.
+Recent development includes enhanced video embedding and feeds, scheduled bulletins, event management and integrations that allow authorized clients to work with their websites through NICO Intelligence. The emphasis is on dependable, accessible tools that solve everyday business problems without requiring clients to become software administrators.
 
-<small>**Technology:** PHP, WordPress APIs, WooCommerce, JavaScript, HTML, CSS, MySQL-compatible WordPress databases, Git, and GitHub. Includes original plugins and maintained third-party forks.</small>
+<small>**Technology:** PHP, WordPress and WooCommerce APIs, JavaScript, HTML, CSS, MySQL-compatible databases, Git and GitHub.</small>
 
 <br>
 
@@ -40,11 +40,11 @@ For example, ILGM Bulletins lets a client publish a scheduled announcement witho
   <img src="assets/nico-logo.png" alt="NICO Intelligence logo" width="115">
 </div>
 
-NICO Intelligence, short for **Natural Intelligence for Client Operations**, is an AI-assisted interface for everyday website and business tasks. Instead of navigating several WordPress screens, an authorized user can ask an AI assistant to find a product, review a blog post, or prepare a specific change in ordinary language. NICO translates supported requests into narrowly defined WordPress operations and returns results the user can review. **NICO is not itself an AI model:** it connects WordPress to conversational AI interfaces such as ChatGPT and Claude, with Tinker planned as a locally hosted option. Each interface can be used when its NICO connection is available and configured; support is being rolled out rather than assumed to be active across all three.
+NICO Intelligence, short for **Natural Intelligence for Client Operations**, connects conversational AI to WordPress and WooCommerce. Authorized clients can use ChatGPT, Claude, Google Gemini or Tinker to work with their websites in ordinary language, using their existing website accounts and permissions.
 
-NICO is deliberately **not** a replacement for the WordPress dashboard or an unrestricted website administrator. Its supported operations are limited, respect the connected user's permissions, and use human approval and editing protections for changes. Current development focuses on WordPress content and WooCommerce products, with broader integrations considered separately. NICO is developed within ILGM Plugins, connecting conversational AI to existing business software rather than replacing that software.
+NICO supports content creation and editing, Divi 4 layouts and modules, media, video embedding, events, and WooCommerce operations including products, orders, customers and sales reporting. Development also includes TablePress integration. NICO is not an AI model or an unrestricted website administrator. Its independently maintained software connects AI assistants to defined business operations, with permission controls, editing protections and approval requirements where appropriate.
 
-<small>**Technology:** PHP, WordPress and WooCommerce APIs, Model Context Protocol (MCP), JSON-based tool interfaces, application-password authentication, and AI clients. Server-side capability checks, editing locks, and version validation protect changes.</small>
+<small>**Technology:** PHP, WordPress and WooCommerce APIs, Divi 4, Model Context Protocol (MCP), OAuth 2.0 with PKCE, application-password fallback and server-side authorization.</small>
 
 <br>
 
@@ -61,11 +61,11 @@ NICO is deliberately **not** a replacement for the WordPress dashboard or an unr
   <img src="assets/tinker-studio-mark.png" alt="Tinker Studio logo" width="115">
 </div>
 
-Tinker AI Studio is ILGM's research and development environment for **locally hosted artificial intelligence**. It investigates how language models can run on hardware ILGM controls, how they can use private reference material, and how people can choose the right model for writing, coding, research, or other tasks. The work is intended to make AI more adaptable, understandable, and useful in actual software workflows.
+Tinker AI Studio is a locally hosted artificial intelligence workshop for software development, research, writing, experimentation and practical problem solving. It brings together Tinker Studio, the application where work happens; Tinker OS, the operating principles and instructions guiding AI interactions; and Tinker Config, the workspace configuration and document templates.
 
-A major reason for building Tinker is resilience. Cloud AI services are powerful, but availability, pricing, privacy requirements, and product changes are outside a client's control. Tinker explores local alternatives and reusable knowledge systems, including Tinker Base and Tinker Wiki, that could eventually complement services such as NICO. This is an engineering laboratory, not a claim that local models already replace every cloud capability.
+Current development includes local model evaluation, configurable reasoning, image-aware conversations, conversation export, code validation using real development tools, and MCP connections such as NICO. Tinker Base and Tinker Wiki are independently developed knowledge components intended to complement the Studio. The goal is to give people greater control over their AI tools and information while keeping human judgment at the center of the work.
 
-<small>**Technology:** Locally hosted language models, GGUF model files, llama.cpp, Apple silicon, local HTTP APIs, and a custom application interface. Model selection, orchestration, and reusable knowledge are active development areas.</small>
+<small>**Technology:** Apple silicon, local language models, GGUF, llama.cpp, local HTTP APIs, MCP and custom application interfaces.</small>
 
 <br>
 
@@ -82,15 +82,15 @@ A major reason for building Tinker is resilience. Cloud AI services are powerful
   <img src="assets/switchit-logo.png" alt="SwitchIt logo" width="115">
 </div>
 
-SwitchIt SRBO (**Small Railroad Big Operations**) is a model railroad operations application designed to make realistic switching accessible to everyday hobbyists. Inspired by traditional Inglenook shunting puzzles, it helps people discover how much they can learn and enjoy with a locomotive, a handful of cars, and a few pieces of track. Whether on a shelf layout, a portable module, a tabletop, or even the living room floor, operators can experience meaningful railroad operations without a large layout or complicated paperwork.
+SwitchIt SRBO (**Small Railroad Big Operations**) brings realistic switching operations to compact model railroads, including shelf layouts, T-Trak modules and tabletop switching districts. Inspired by traditional Inglenook switching, it supports both traditional and compact operating templates and generates solvable assignments for the operator's own equipment and track plans.
 
-SwitchIt manages locomotive and rolling stock inventories, track configurations, switching assignments, and operating sessions. A mobile companion brings switching assignments and car position tracking to the layout. **SwitchIt is not a game or a train-control system:** the software prepares and manages the operating session; the person physically operates the trains and makes the switching decisions.
+SwitchIt brings together locomotive and rolling stock inventory, reusable track plans, session design and dispatcher workflows. A phone companion supports assignments and car position verification over the local network. The software creates the assignment; the operator physically runs the trains and makes the switching decisions. No cloud service or AI is required.
 
-SwitchIt is a personal passion project intended to be available as a free, noncommercial application for the model railroad community. Development is ongoing, with early access planned for January 2027.
+SwitchIt is a personal passion project intended to be available as a free, noncommercial application for the model railroad community. Early access is planned for January 2027.
 
 **Learn more, watch demonstrations, and register your interest at [SwitchIt SRBO](https://www.switchitsrbo.com/).**
 
-<small>**Technology:** Node.js, SQLite, JavaScript, HTML, CSS, and a native macOS AppKit/WebKit wrapper. Local-first architecture with a mobile companion over the local network; Windows support is planned.</small>
+<small>**Technology:** Node.js, SQLite, JavaScript, HTML, CSS, native macOS AppKit/WebKit and local-network companion interfaces.</small>
 
 <br>
 
@@ -107,11 +107,11 @@ SwitchIt is a personal passion project intended to be available as a free, nonco
   <img src="assets/circuitworks-eb-logo.jpg" alt="CircuitWorks TechBench logo" width="115">
 </div>
 
-CircuitWorks TechBench is the hands-on engineering side of ILGM, where **software meets physical electronics**. Its projects explore microcontrollers, sensors, firmware, and connected devices. Instead of stopping at a website or application screen, CircuitWorks asks how software can measure, monitor, or control something in the physical world.
+CircuitWorks TechBench is a hands-on engineering workshop where software meets physical electronics. Its projects explore microcontrollers, sensors, embedded firmware, custom circuits and practical automation, including electronic systems for model railroad operations.
 
-Experiments with Arduino and ESP32-class hardware provide a place to test device communication, automation logic, repairability, and practical prototypes. The value to ILGM is not a catalog of finished consumer products. It is experience solving problems that involve both code and hardware, including the difficult part of getting several components to work reliably together.
+Current work includes RAILS, the Railroad Awareness, Intelligence & Logistics System, and IRROD, its interactive dispatcher component. These projects explore how independently useful devices can cooperate through observation, communication and coordination while leaving the human operator in control. Schematics, firmware, experiments and engineering decisions are preserved so designs can be repaired, extended and reused.
 
-<small>**Technology:** Arduino and ESP32 microcontrollers, embedded firmware, sensor interfaces, device communication, and hardware prototyping. Specific programming languages and frameworks vary by experiment.</small>
+<small>**Technology:** Arduino, ESP32, embedded firmware, sensor interfaces, device communication, custom circuitry and hardware prototyping.</small>
 
 <br>
 
@@ -128,11 +128,11 @@ Experiments with Arduino and ESP32-class hardware provide a place to test device
   <img src="assets/code-manager-logo.jpg" alt="Code Manager logo" width="115">
 </div>
 
-Code Manager brings together **two important parts of operating ILGM software: community feedback and controlled software access**. On the community side, invited testers and users can report bugs, suggest improvements, discuss problems, and help shape upcoming releases. This gives development teams a structured way to hear from the people actually using an application.
+Code Manager is a WordPress-based platform for organizing software projects, documentation and private collaboration. It provides a public project directory and individually public Wiki documents, alongside an invitation-only portal for contributors and testers. Administrators manage the platform through WordPress, while GitHub remains the development and issue tracking system.
 
-On the access side, Code Manager is being developed to manage license keys, authorized installations, and related release information. The aim is to make software distribution and customer participation easier to manage without mixing public discussion with sensitive licensing controls. It is an internal platform under development, not a public service that is already available for general registration.
+The platform supports ILGM's growing software ecosystem, including customer-facing NICO setup and usage documentation. Its purpose is to make software information and collaboration easier to manage while keeping private project work separate from public resources. Development and verification continue as the platform evolves.
 
-<small>**Technology:** Planned web-based community and licensing workflows, license-key validation, installation records, and application integration. The final implementation stack is not yet documented in the public project overview.</small>
+<small>**Technology:** PHP, WordPress, web-based project and documentation workflows, access controls and GitHub-based development.</small>
 
 <br>
 
@@ -149,11 +149,11 @@ On the access side, Code Manager is being developed to manage license keys, auth
   <img src="assets/chris-os-logo.png" alt="Chris OS logo" width="115">
 </div>
 
-Chris OS is a **personal knowledge and engineering framework**, not a conventional operating system. It organizes the principles, standards, decisions, and lessons behind work in software, electronics, design, accessibility, and creative projects. The purpose is to preserve not just the finished result, but why a particular approach was chosen and what someone should know before changing it.
+Chris OS is a personal knowledge management system and shared engineering philosophy, not a conventional operating system. It preserves the reasoning, observations, decisions and lessons behind software, electronics, design, accessibility and creative work so that knowledge remains useful across projects.
 
-Its documentation helps keep separate projects consistent without forcing them into the same codebase. It establishes practices for reviewing a problem, collaborating with AI, documenting decisions, and keeping technical work maintainable. Widow Creek remains the separate public home for personal interests and experiments; Chris OS is the framework for carrying what is learned from one project into the next.
+Its documentation establishes standards for engineering, interface design, human and AI collaboration, accessibility, knowledge management, and software release acceptance and closeout. Individual repositories retain their own implementation details while drawing on these common principles. Widow Creek remains the public workshop for personal interests and experiments; Chris OS preserves the understanding that carries from one project to the next.
 
-<small>**Technology:** Markdown documentation, Git and GitHub version control, repository standards, structured project archives, and human-guided AI workflows. Chris OS is primarily a knowledge system rather than a programming-language-specific application.</small>
+<small>**Technology:** Markdown, Git and GitHub, structured knowledge and project archives, repository standards and human-guided AI workflows.</small>
 
 ## The common thread
 
