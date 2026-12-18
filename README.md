@@ -23,6 +23,8 @@ ILGM Plugins is the software foundation behind many of the websites ILGM builds 
 
 Recent development includes enhanced video embedding and feeds, scheduled bulletins, event management and integrations that allow authorized clients to work with their websites through NICO Intelligence. The emphasis is on dependable, accessible tools that solve everyday business problems without requiring clients to become software administrators.
 
+**Learn more at [ILGM](https://www.ilgminc.com/).**
+
 <small>**Technology:** PHP, WordPress and WooCommerce APIs, JavaScript, HTML, CSS, MySQL-compatible databases, Git and GitHub.</small>
 
 <br>
@@ -43,6 +45,8 @@ Recent development includes enhanced video embedding and feeds, scheduled bullet
 NICO Intelligence, short for **Natural Intelligence for Client Operations**, connects conversational AI to WordPress and WooCommerce. Authorized clients can use ChatGPT, Claude, Google Gemini or Tinker to work with their websites in ordinary language, using their existing website accounts and permissions.
 
 NICO supports content creation and editing, Divi 4 layouts and modules, media, video embedding, events, and WooCommerce operations including products, orders, customers and sales reporting. Development also includes TablePress integration. NICO is not an AI model or an unrestricted website administrator. Its independently maintained software connects AI assistants to defined business operations, with permission controls, editing protections and approval requirements where appropriate.
+
+**Learn more at [NICO Intelligence](https://www.ilgminc.com/introducing-nico-intelligence/).**
 
 <small>**Technology:** PHP, WordPress and WooCommerce APIs, Divi 4, Model Context Protocol (MCP), OAuth 2.0 with PKCE, application-password fallback and server-side authorization.</small>
 
@@ -132,6 +136,8 @@ Code Manager is a WordPress-based platform for organizing software projects, doc
 
 The platform supports ILGM's growing software ecosystem, including customer-facing NICO setup and usage documentation. Its purpose is to make software information and collaboration easier to manage while keeping private project work separate from public resources. Development and verification continue as the platform evolves.
 
+**Learn more at [Code Manager](https://www.ilgmcodemanager.com/).**
+
 <small>**Technology:** PHP, WordPress, web-based project and documentation workflows, access controls and GitHub-based development.</small>
 
 <br>
@@ -152,6 +158,8 @@ The platform supports ILGM's growing software ecosystem, including customer-faci
 Chris OS is a personal knowledge management system and shared engineering philosophy, not a conventional operating system. It preserves the reasoning, observations, decisions and lessons behind software, electronics, design, accessibility and creative work so that knowledge remains useful across projects.
 
 Its documentation establishes standards for engineering, interface design, human and AI collaboration, accessibility, knowledge management, and software release acceptance and closeout. Individual repositories retain their own implementation details while drawing on these common principles. Widow Creek remains the public workshop for personal interests and experiments; Chris OS preserves the understanding that carries from one project to the next.
+
+**Learn more at [Widow Creek](https://www.widowcreek.com/).**
 
 <small>**Technology:** Markdown, Git and GitHub, structured knowledge and project archives, repository standards and human-guided AI workflows.</small>
 
